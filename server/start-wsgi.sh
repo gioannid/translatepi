@@ -1,0 +1,1 @@
+gunicorn --bind 0.0.0.0:19999 'translate_server:wsgi_app' --worker-class gthread --threads 4 --chdir ../src/server --capture-output --log-file ../../server/translatepi_stdout.log --access-logfile ../../server/wsgi_access.log --access-logformat '%(t)s "%(r)s" %(s)s %(b)s "%({content-type}i)s"'

@@ -1,0 +1,9 @@
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+
+# Ignore Python bytecode
+*.pyc
+__pycache__/

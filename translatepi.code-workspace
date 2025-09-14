@@ -1,0 +1,45 @@
+{
+	"folders": [
+		{
+			"path": "src"
+		}
+	],
+	"settings": {
+		"python.testing.cwd": ".\\server",
+		"python.terminal.executeInFileDir": true,
+		"terminal.integrated.defaultProfile.windows": "Command Prompt",
+		"python.analysis.typeCheckingMode": "basic"
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+			"name": "Server",
+			"type": "debugpy",
+			"request": "launch",
+			"cwd": "${workspaceFolder}/server",
+			"program": "translate_server.py",
+			"console": "integratedTerminal",
+			"args": ["--testing"]
+			},
+			{
+			"name": "HTML Client",
+			"type": "debugpy",
+			"request": "launch",
+			"cwd": "${workspaceFolder}/client",
+			"module": "streamlit",
+			"console": "externalTerminal",
+			"args": ["run", "translate_client.py", "html", "${workspaceFolder}/..", "upload=${workspaceFolder}/../server/test", "testing"]
+			},
+			{
+			"name": "srt Client",
+			"type": "debugpy",
+			"request": "launch",
+			"cwd": "${workspaceFolder}/client",
+			"module": "streamlit",
+			"console": "externalTerminal",
+			"args": ["run", "translate_client.py", "subtitles", "${workspaceFolder}/..", "upload=${workspaceFolder}/../server/test", "testing"]
+			}
+		]
+	}
+}

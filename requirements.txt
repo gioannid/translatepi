@@ -1,0 +1,11 @@
+Flask>=2.2.3
+srt
+pandas==2.2.2
+browser_cookie3
+streamlit>=1.29.0
+streamlit_tree_select
+pyTelegramBotAPI>=4.27.0
+EbookLib==0.18
+beautifulsoup4==4.12.3
+g4f[all]>=0.6.2.8
+openai
