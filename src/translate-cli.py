@@ -172,11 +172,6 @@ async def main():
                   5 if args.verbose else logging.DEBUG if args.debug else logging.INFO,
                   args.log_file)
 
-    # --- Prepare files ---
-    if not args.input_file.exists():
-        LOGGER.error(f"Input file not found at '{args.input_file}'")
-        sys.exit(1)
-
     # --- Initialize Content and Translator ---
     ContentHandler, signature = get_content_handler(args.input_file)
     translator_params = parse_config_args(args.config)
