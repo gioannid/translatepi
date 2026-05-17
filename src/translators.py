@@ -17,7 +17,7 @@ import translation_content
 import google_trans_new
 # requirements
 import browser_cookie3
-import g4f.Provider, g4f.client, g4f.errors, g4f.providers.response
+import g4f.Provider, g4f.client, g4f.errors
 import openai
 from openai import AsyncOpenAI
 
