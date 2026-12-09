@@ -1,0 +1,170 @@
+{
+  "pages": 1,
+  "blocks": 47,
+  "reasons": {
+    "": 40,
+    "literal/contents": 3,
+    "symbol/number": 4
+  },
+  "sample_blocks": 31,
+  "sample_pages": [
+    1
+  ],
+  "modes": {
+    "layout": {
+      "repainted": 0,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": null,
+      "outside": 46704,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 46704,
+          "changed": 46704,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "identity": {
+      "repainted": 40,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 0.999,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 57101,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "uppercase": {
+      "repainted": 40,
+      "small": 2,
+      "shrunk": 2,
+      "median_ratio": 0.907,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 93078,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "125": {
+      "repainted": 40,
+      "small": 2,
+      "shrunk": 6,
+      "median_ratio": 0.81,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 80110,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "150": {
+      "repainted": 40,
+      "small": 17,
+      "shrunk": 23,
+      "median_ratio": 0.678,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 81304,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "greek": {
+      "repainted": 31,
+      "small": 0,
+      "shrunk": 1,
+      "median_ratio": 1.0,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 81391,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        }
+      ]
+    },
+    "mupdf": {
+      "repainted": 31,
+      "small": 0,
+      "shrunk": 1,
+      "median_ratio": 1.0,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 81391,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        }
+      ]
+    },
+    "pdfium": {
+      "repainted": 31,
+      "small": 0,
+      "shrunk": 1,
+      "median_ratio": 1.0,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 33,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 81391,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 33
+        }
+      ]
+    }
+  }
+}

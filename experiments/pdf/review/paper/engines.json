@@ -1,0 +1,354 @@
+[
+  {
+    "page": 1,
+    "mupdf_words": 679,
+    "pdfium_chars": 2619,
+    "edits": 12,
+    "pdfium_removed": 34
+  },
+  {
+    "page": 2,
+    "mupdf_words": 713,
+    "pdfium_chars": 2909,
+    "edits": 2,
+    "pdfium_removed": 2
+  },
+  {
+    "page": 3,
+    "mupdf_words": 564,
+    "pdfium_chars": 3913,
+    "edits": 0
+  },
+  {
+    "page": 4,
+    "mupdf_words": 598,
+    "pdfium_chars": 3986,
+    "edits": 0
+  },
+  {
+    "page": 5,
+    "mupdf_words": 627,
+    "pdfium_chars": 3982,
+    "edits": 0
+  },
+  {
+    "page": 6,
+    "mupdf_words": 512,
+    "pdfium_chars": 3599,
+    "edits": 0
+  },
+  {
+    "page": 7,
+    "mupdf_words": 637,
+    "pdfium_chars": 3931,
+    "edits": 0
+  },
+  {
+    "page": 8,
+    "mupdf_words": 681,
+    "pdfium_chars": 4192,
+    "edits": 0
+  },
+  {
+    "page": 9,
+    "mupdf_words": 598,
+    "pdfium_chars": 3830,
+    "edits": 0
+  },
+  {
+    "page": 10,
+    "mupdf_words": 528,
+    "pdfium_chars": 3261,
+    "edits": 0
+  },
+  {
+    "page": 11,
+    "mupdf_words": 634,
+    "pdfium_chars": 3992,
+    "edits": 0
+  },
+  {
+    "page": 12,
+    "mupdf_words": 678,
+    "pdfium_chars": 4129,
+    "edits": 0
+  },
+  {
+    "page": 13,
+    "mupdf_words": 593,
+    "pdfium_chars": 3692,
+    "edits": 0
+  },
+  {
+    "page": 14,
+    "mupdf_words": 663,
+    "pdfium_chars": 4328,
+    "edits": 0
+  },
+  {
+    "page": 15,
+    "mupdf_words": 619,
+    "pdfium_chars": 4002,
+    "edits": 0
+  },
+  {
+    "page": 16,
+    "mupdf_words": 434,
+    "pdfium_chars": 2632,
+    "edits": 0
+  },
+  {
+    "page": 17,
+    "mupdf_words": 634,
+    "pdfium_chars": 3689,
+    "edits": 0
+  },
+  {
+    "page": 18,
+    "mupdf_words": 522,
+    "pdfium_chars": 3173,
+    "edits": 0
+  },
+  {
+    "page": 19,
+    "mupdf_words": 472,
+    "pdfium_chars": 2703,
+    "edits": 0
+  },
+  {
+    "page": 20,
+    "mupdf_words": 579,
+    "pdfium_chars": 3527,
+    "edits": 0
+  },
+  {
+    "page": 21,
+    "mupdf_words": 683,
+    "pdfium_chars": 3951,
+    "edits": 12,
+    "pdfium_removed": 20
+  },
+  {
+    "page": 22,
+    "mupdf_words": 575,
+    "pdfium_chars": 3639,
+    "edits": 0
+  },
+  {
+    "page": 23,
+    "mupdf_words": 731,
+    "pdfium_chars": 4460,
+    "edits": 0
+  },
+  {
+    "page": 24,
+    "mupdf_words": 517,
+    "pdfium_chars": 3202,
+    "edits": 0
+  },
+  {
+    "page": 25,
+    "mupdf_words": 537,
+    "pdfium_chars": 3151,
+    "edits": 0
+  },
+  {
+    "page": 26,
+    "mupdf_words": 607,
+    "pdfium_chars": 3234,
+    "edits": 0
+  },
+  {
+    "page": 27,
+    "mupdf_words": 566,
+    "pdfium_chars": 3467,
+    "edits": 0
+  },
+  {
+    "page": 28,
+    "mupdf_words": 610,
+    "pdfium_chars": 3723,
+    "edits": 0
+  },
+  {
+    "page": 29,
+    "mupdf_words": 574,
+    "pdfium_chars": 3672,
+    "edits": 0
+  },
+  {
+    "page": 30,
+    "mupdf_words": 600,
+    "pdfium_chars": 3369,
+    "edits": 0
+  },
+  {
+    "page": 31,
+    "mupdf_words": 657,
+    "pdfium_chars": 3893,
+    "edits": 0
+  },
+  {
+    "page": 32,
+    "mupdf_words": 622,
+    "pdfium_chars": 4113,
+    "edits": 0
+  },
+  {
+    "page": 33,
+    "mupdf_words": 682,
+    "pdfium_chars": 4537,
+    "edits": 0
+  },
+  {
+    "page": 34,
+    "mupdf_words": 542,
+    "pdfium_chars": 3518,
+    "edits": 0
+  },
+  {
+    "page": 35,
+    "mupdf_words": 669,
+    "pdfium_chars": 4444,
+    "edits": 0
+  },
+  {
+    "page": 36,
+    "mupdf_words": 592,
+    "pdfium_chars": 3784,
+    "edits": 0
+  },
+  {
+    "page": 37,
+    "mupdf_words": 550,
+    "pdfium_chars": 3360,
+    "edits": 0
+  },
+  {
+    "page": 38,
+    "mupdf_words": 692,
+    "pdfium_chars": 4486,
+    "edits": 0
+  },
+  {
+    "page": 39,
+    "mupdf_words": 536,
+    "pdfium_chars": 3442,
+    "edits": 0
+  },
+  {
+    "page": 40,
+    "mupdf_words": 557,
+    "pdfium_chars": 3647,
+    "edits": 0
+  },
+  {
+    "page": 41,
+    "mupdf_words": 737,
+    "pdfium_chars": 4373,
+    "edits": 0
+  },
+  {
+    "page": 42,
+    "mupdf_words": 644,
+    "pdfium_chars": 4045,
+    "edits": 0
+  },
+  {
+    "page": 43,
+    "mupdf_words": 617,
+    "pdfium_chars": 3754,
+    "edits": 0
+  },
+  {
+    "page": 44,
+    "mupdf_words": 550,
+    "pdfium_chars": 3208,
+    "edits": 0
+  },
+  {
+    "page": 45,
+    "mupdf_words": 617,
+    "pdfium_chars": 3940,
+    "edits": 0
+  },
+  {
+    "page": 46,
+    "mupdf_words": 590,
+    "pdfium_chars": 3638,
+    "edits": 0
+  },
+  {
+    "page": 47,
+    "mupdf_words": 578,
+    "pdfium_chars": 3806,
+    "edits": 0
+  },
+  {
+    "page": 48,
+    "mupdf_words": 577,
+    "pdfium_chars": 3771,
+    "edits": 0
+  },
+  {
+    "page": 49,
+    "mupdf_words": 563,
+    "pdfium_chars": 3704,
+    "edits": 0
+  },
+  {
+    "page": 50,
+    "mupdf_words": 477,
+    "pdfium_chars": 3009,
+    "edits": 0
+  },
+  {
+    "page": 51,
+    "mupdf_words": 341,
+    "pdfium_chars": 2424,
+    "edits": 2,
+    "pdfium_removed": 2
+  },
+  {
+    "page": 52,
+    "mupdf_words": 378,
+    "pdfium_chars": 2630,
+    "edits": 0
+  },
+  {
+    "page": 53,
+    "mupdf_words": 328,
+    "pdfium_chars": 2251,
+    "edits": 0
+  },
+  {
+    "page": 54,
+    "mupdf_words": 317,
+    "pdfium_chars": 2348,
+    "edits": 0
+  },
+  {
+    "page": 55,
+    "mupdf_words": 329,
+    "pdfium_chars": 2368,
+    "edits": 0
+  },
+  {
+    "page": 56,
+    "mupdf_words": 313,
+    "pdfium_chars": 2260,
+    "edits": 0
+  },
+  {
+    "page": 57,
+    "mupdf_words": 304,
+    "pdfium_chars": 2128,
+    "edits": 0
+  },
+  {
+    "page": 58,
+    "mupdf_words": 236,
+    "pdfium_chars": 1843,
+    "edits": 0
+  }
+]

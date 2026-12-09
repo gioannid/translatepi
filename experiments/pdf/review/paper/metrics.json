@@ -1,0 +1,3378 @@
+{
+  "pages": 58,
+  "blocks": 2134,
+  "reasons": {
+    "": 854,
+    "math/code": 638,
+    "symbol/number": 321,
+    "literal/contents": 26,
+    "form": 1,
+    "formula": 6,
+    "references": 288
+  },
+  "sample_blocks": 27,
+  "sample_pages": [
+    1,
+    2,
+    21,
+    51
+  ],
+  "modes": {
+    "layout": {
+      "repainted": 0,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": null,
+      "outside": 5934654,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 75752,
+          "changed": 75752,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 87590,
+          "changed": 87590,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 115928,
+          "changed": 115928,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 116205,
+          "changed": 116205,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 116459,
+          "changed": 116459,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 108263,
+          "changed": 108263,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 114864,
+          "changed": 114864,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 117256,
+          "changed": 117256,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 112614,
+          "changed": 112614,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 94823,
+          "changed": 94823,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 113170,
+          "changed": 113170,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 114747,
+          "changed": 114747,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 105959,
+          "changed": 105959,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 122457,
+          "changed": 122457,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 117832,
+          "changed": 117832,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 77648,
+          "changed": 77648,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 107648,
+          "changed": 107648,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 93618,
+          "changed": 93618,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 80510,
+          "changed": 80510,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 104391,
+          "changed": 104391,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 117088,
+          "changed": 117088,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 22,
+          "outside": 105406,
+          "changed": 105406,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 125698,
+          "changed": 125698,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 95739,
+          "changed": 95739,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 92954,
+          "changed": 92954,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 97448,
+          "changed": 97448,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 104681,
+          "changed": 104681,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 110121,
+          "changed": 110121,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 107908,
+          "changed": 107908,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 101183,
+          "changed": 101183,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 115168,
+          "changed": 115168,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 120286,
+          "changed": 120286,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 124528,
+          "changed": 124528,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 105996,
+          "changed": 105996,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 121618,
+          "changed": 121618,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 109140,
+          "changed": 109140,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 100498,
+          "changed": 100498,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 126639,
+          "changed": 126639,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 102177,
+          "changed": 102177,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 105562,
+          "changed": 105562,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 116918,
+          "changed": 116918,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 115973,
+          "changed": 115973,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 108156,
+          "changed": 108156,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 96666,
+          "changed": 96666,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 115396,
+          "changed": 115396,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 107097,
+          "changed": 107097,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 112935,
+          "changed": 112935,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 110650,
+          "changed": 110650,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 108436,
+          "changed": 108436,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 88761,
+          "changed": 88761,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 75998,
+          "changed": 75998,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 52,
+          "outside": 80721,
+          "changed": 80721,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 69422,
+          "changed": 69422,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 72346,
+          "changed": 72346,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 72386,
+          "changed": 72386,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 69362,
+          "changed": 69362,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 65705,
+          "changed": 65705,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 60154,
+          "changed": 60154,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "identity": {
+      "repainted": 855,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 1.0,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 71732,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 103581,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 237770,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 232295,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 183675,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 207036,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 138678,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 196488,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 200746,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 119241,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 222595,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 167831,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 196127,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 242554,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 225354,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 149667,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 215522,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 165331,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 64457,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 170254,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 0,
+          "changed": 183905,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 192757,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 183531,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 137849,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 128705,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 49843,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 144074,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 142110,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 190469,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 93088,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 91609,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 225333,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 197567,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 218970,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 191078,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 213772,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 108709,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 206162,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 204583,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 188630,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 120333,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 210704,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 174586,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 130482,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 228757,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 180134,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 211332,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 198684,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 204889,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 140293,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 33750,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "uppercase": {
+      "repainted": 855,
+      "small": 41,
+      "shrunk": 107,
+      "median_ratio": 0.788,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 76406,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 111966,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 258039,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 245799,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 203249,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 222829,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 151427,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 208038,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 212095,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 128875,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 248332,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 187283,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 216434,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 251203,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 245961,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 174858,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 229716,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 184572,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 64832,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 189150,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 0,
+          "changed": 196482,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 204680,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 190658,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 153238,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 138065,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 53767,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 156022,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 155197,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 200341,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 95894,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 103069,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 241362,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 214687,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 235206,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 208257,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 230929,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 125402,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 223651,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 225006,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 200346,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 130570,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 227693,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 192104,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 141913,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 253992,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 193604,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 232730,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 214359,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 227816,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 147246,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 34588,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "125": {
+      "repainted": 855,
+      "small": 8,
+      "shrunk": 16,
+      "median_ratio": 0.892,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 74215,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 107450,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 249339,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 236517,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 194317,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 218438,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 143500,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 200979,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 205944,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 122931,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 238766,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 174233,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 205057,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 247739,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 238243,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 164274,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 224687,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 176414,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 64774,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 179421,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 0,
+          "changed": 190547,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 198526,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 187918,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 146021,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 134239,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 51569,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 150602,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 150566,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 196280,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 94527,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 97265,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 234459,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 203078,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 229511,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 198989,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 221657,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 117333,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 212646,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 213461,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 195131,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 122953,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 219290,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 182253,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 138088,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 243448,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 185560,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 224909,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 207217,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 214981,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 142899,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 34676,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "150": {
+      "repainted": 855,
+      "small": 140,
+      "shrunk": 472,
+      "median_ratio": 0.744,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 75648,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 108266,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 244794,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 232200,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 190438,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 213846,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 144455,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 199434,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 202190,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 123044,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 232181,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 175903,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 205354,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 238643,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 234069,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 163494,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 220390,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 171334,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 62599,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 177339,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 0,
+          "changed": 188257,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 192674,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 183205,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 142496,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 131764,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 50856,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 147418,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 146153,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 191583,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 92024,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 94842,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 228409,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 199265,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 224932,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 199870,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 216845,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 120700,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 213371,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 213319,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 190502,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 122050,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 212386,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 184068,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 135143,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 239358,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 183072,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 216482,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 203363,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 217688,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 142233,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 33633,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "greek": {
+      "repainted": 28,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 1.0,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 78309,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 3202,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 0,
+          "changed": 37734,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 3789,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "mupdf": {
+      "repainted": 28,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 1.0,
+      "outside": 883,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 473,
+      "details": [
+        {
+          "page": 1,
+          "outside": 8,
+          "changed": 78317,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 148
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 3202,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 875,
+          "changed": 38659,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 319
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 3789,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 6
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "pdfium": {
+      "repainted": 28,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 1.0,
+      "outside": 585,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 3268,
+      "details": [
+        {
+          "page": 1,
+          "outside": 21,
+          "changed": 78591,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 21
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 3202,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 291
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 5,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 6,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 7,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 8,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 9,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 10,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 11,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 12,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 13,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 14,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 15,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 16,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 17,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 18,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 19,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 20,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 21,
+          "outside": 564,
+          "changed": 38298,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 2204
+        },
+        {
+          "page": 22,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 23,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 24,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 25,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 26,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 27,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 28,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 29,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 30,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 31,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 32,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 33,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 34,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 35,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 36,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 37,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 38,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 39,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 40,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 41,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 42,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 43,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 44,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 45,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 46,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 47,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 48,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 49,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 50,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 51,
+          "outside": 0,
+          "changed": 3789,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 752
+        },
+        {
+          "page": 52,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 53,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 54,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 55,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 56,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 57,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 58,
+          "outside": 0,
+          "changed": 0,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    }
+  }
+}

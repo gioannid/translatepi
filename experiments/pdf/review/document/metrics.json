@@ -1,0 +1,344 @@
+{
+  "pages": 4,
+  "blocks": 122,
+  "reasons": {
+    "": 56,
+    "math/code": 54,
+    "literal/contents": 12
+  },
+  "sample_blocks": 60,
+  "sample_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "modes": {
+    "layout": {
+      "repainted": 0,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": null,
+      "outside": 117025,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 37019,
+          "changed": 37019,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 30822,
+          "changed": 30822,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 35261,
+          "changed": 35261,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 13923,
+          "changed": 13923,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "identity": {
+      "repainted": 62,
+      "small": 0,
+      "shrunk": 0,
+      "median_ratio": 0.997,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 62572,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 11906,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 36925,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 8451,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "uppercase": {
+      "repainted": 62,
+      "small": 0,
+      "shrunk": 5,
+      "median_ratio": 0.845,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 85336,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 18724,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 58991,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 9915,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "125": {
+      "repainted": 62,
+      "small": 8,
+      "shrunk": 8,
+      "median_ratio": 0.818,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 82746,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 16909,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 48759,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 10105,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "150": {
+      "repainted": 62,
+      "small": 11,
+      "shrunk": 37,
+      "median_ratio": 0.669,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 82863,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 17243,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 53298,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 10074,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "greek": {
+      "repainted": 66,
+      "small": 4,
+      "shrunk": 2,
+      "median_ratio": 0.996,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 79098,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 20437,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 68047,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 30892,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "mupdf": {
+      "repainted": 66,
+      "small": 4,
+      "shrunk": 2,
+      "median_ratio": 0.996,
+      "outside": 0,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 0,
+      "details": [
+        {
+          "page": 1,
+          "outside": 0,
+          "changed": 79098,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 2,
+          "outside": 0,
+          "changed": 20437,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 0,
+          "changed": 68047,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 0
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 30892,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    },
+    "pdfium": {
+      "repainted": 66,
+      "small": 4,
+      "shrunk": 2,
+      "median_ratio": 0.996,
+      "outside": 23123,
+      "missing": 0,
+      "remaining": 0,
+      "poppler_outside": 5061,
+      "details": [
+        {
+          "page": 1,
+          "outside": 5131,
+          "changed": 84261,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 4111
+        },
+        {
+          "page": 2,
+          "outside": 16643,
+          "changed": 37080,
+          "missing": [],
+          "remaining": []
+        },
+        {
+          "page": 3,
+          "outside": 1349,
+          "changed": 69396,
+          "missing": [],
+          "remaining": [],
+          "poppler_outside": 950
+        },
+        {
+          "page": 4,
+          "outside": 0,
+          "changed": 30892,
+          "missing": [],
+          "remaining": []
+        }
+      ]
+    }
+  }
+}

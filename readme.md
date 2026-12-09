@@ -3,6 +3,8 @@
 
 TranslatePi is a versatile translation tool designed to handle various document types, including **subtitles**, **HTML pages**, and **epub/mobi ebooks**. It offers both a command-line interface (CLI) for direct translation using any of the supported providers and a robust web-based client/server architecture for orchestrating arbitrarily complex or time-consuming translation jobs. The name "TranslatePi" reflects the application design for efficient deployment on low-resources always-on Linux servers, such as a Raspberry Pi. Its architecture enables a lightweight local footprint while harnessing powerful remote translation capabilities provided by external AI services.
 
+PDF translation is experimental. See the [implementation plan and prototype findings](experiments/pdf/PLAN.md) for current progress and remaining work.
+
 ## Table of Contents
 - [Installation and Setup](#installation-and-setup)
 - [Translation Providers](#translation-providers)
