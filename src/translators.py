@@ -899,6 +899,12 @@ class OpenAITranslator (Translator):
              self._api_key = params[self.FIELD_API_KEY]
              self._current_key = 0
 
+    def _create_messages(self, englishText: str) -> list[dict]:
+        return [
+            {"role": "system", "content": unquote_prompt(self, self.prompt)},
+            {"role": "user", "content": englishText}
+        ]
+
     def supports_multiple_providers(self) -> bool:
         return True
     
@@ -962,10 +968,7 @@ class OpenAITranslator (Translator):
         index = None
         try:
             englishText = "\n".join(batch.compound_entries(max_length=self.max_length // 2))
-            messages = [
-                {"role": "system", "content": unquote_prompt(self, self.prompt)},
-                {"role": "user", "content": englishText}
-            ]
+            messages = self._create_messages(englishText)
             assert self._client, "No active connection to provider!"
             async with asyncio.timeout(self.watchdog_timer):
                 if self.DEBUG_SIMULATE:
@@ -1166,10 +1169,7 @@ class OpenAIBatchTranslator (OpenAITranslator):
                         "url": "/v1/chat/completions",
                         "body": {
                             "model": self.model,
-                            "messages": [
-                                {"role": "system", "content": unquote_prompt(self, self.prompt)},
-                                {"role": "user", "content": englishText}
-                            ]
+                            "messages": self._create_messages(englishText)
                         }
                     })
                 if log:
@@ -1287,6 +1287,51 @@ class GeminiTranslator(OpenAITranslator):
     Inherits from OpenAITranslator and overrides the model and endpoint configuration
     via different parameters in DEFAULT_CONFIGURATION_OPTIONS.
     """
+
+
+class TranslategemmaTranslator(OpenAITranslator):
+    """
+    A translator class that uses the Translategemma model through an OpenAI-compatible endpoint.
+    """
+    def __init__(self,
+                 source_language: str | None,
+                 target_language: str,
+                 content: translation_content.Content,
+                 *,
+                 debug: dict | None = None,
+                 **params: dict
+                 ):
+        super().__init__(source_language, target_language, content, debug=debug, **params)
+        
+        # Resolve language codes using google_trans_new.LANGUAGES if names are provided
+        languages = dict((v, k) for k, v in google_trans_new.LANGUAGES.items())
+        
+        src_lang = (self.source_language or "").lower()
+        if src_lang in google_trans_new.LANGUAGES:
+            self.source_lang_code = src_lang
+        else:
+            self.source_lang_code = languages.get(src_lang, "en")
+            
+        tgt_lang = (self.target_language or "").lower()
+        if tgt_lang in google_trans_new.LANGUAGES:
+            self.target_lang_code = tgt_lang
+        else:
+            self.target_lang_code = languages.get(tgt_lang, "el")
+
+    def _create_messages(self, englishText: str) -> list[dict]:
+        return [
+            {
+                "role": "user",
+                "content": [
+                    {
+                        "type": "text",
+                        "source_lang_code": self.source_lang_code,
+                        "target_lang_code": self.target_lang_code,
+                        "text": englishText
+                    }
+                ]
+            }
+        ]
 
 
 class Gpt4FreeTranslator (Translator):
@@ -1651,7 +1696,17 @@ DEFAULT_CONFIGURATION_OPTIONS = {
                                 OpenAITranslator.FIELD_MODEL: "gemini-2.5-flash",
                                 OpenAITranslator.FIELD_TEMPERATURE: 0.8,
                                 OpenAITranslator.FIELD_ENDPOINT: "https://generativelanguage.googleapis.com/v1beta/openai/"}, 
-                                
+
+    TranslategemmaTranslator.__name__: {Translator.FIELD_RETRY_TIME: DEFAULT_RETRY_TIME,
+                                        Translator.FIELD_WATCHDOG_TIMER: 10.0 * 60,
+                                        Translator.FIELD_MAX_RETRIES_PER_MIN: 32.0,
+                                        Translator.FIELD_MAX_LENGTH: 4500,
+                                        Translator.FIELD_PROMPT: None,
+                                        OpenAITranslator.FIELD_ENDPOINT: "http://localhost",
+                                        OpenAITranslator.FIELD_MODEL: "translategemma",
+                                        OpenAITranslator.FIELD_API_KEY: [],
+                                        OpenAITranslator.FIELD_TEMPERATURE: 0.8},
+
     Gpt4FreeTranslator.__name__: {Translator.FIELD_RETRY_TIME: DEFAULT_RETRY_TIME,
                                   Translator.FIELD_WATCHDOG_TIMER: DEFAULT_WATCHDOG_TIMER,
                                   Translator.FIELD_MAX_LENGTH: 2000,

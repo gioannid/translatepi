@@ -385,6 +385,9 @@ class Test_2_Notifications (server.test.globals.TestTranslatePi):
         self.log(f'Bot reply received to "{original}": "{reply}"')
 
     def setUp(self):
+        import translate_pi_server_config # type: ignore
+        if not getattr(translate_pi_server_config, "TELEGRAM_BOT_TOKEN", None):
+            self.skipTest("No TELEGRAM_BOT_TOKEN defined")
         super().setUp()
         self.setUpApp(logging.DEBUG, simulate_translation=True)
         import server.telegram_bot

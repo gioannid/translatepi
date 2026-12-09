@@ -301,8 +301,17 @@ class Test_1_Workflows (server.test.globals.TestTranslatePi):
             jobs[0][api.FIELD_COMPLETION][Content.COMPLETION_TOTAL]
         )
         self.assertIsNotNone(self.content)
+
+    def _require_openai_key(self):
+        api_keys = (
+            OPENAI_BATCH_SERVICE.get(translators.OpenAITranslator.FIELD_API_KEY)
+            or translators.DEFAULT_CONFIGURATION_OPTIONS[translators.OpenAIBatchTranslator.__name__][translators.OpenAITranslator.FIELD_API_KEY]
+        )
+        if not any(api_keys or []):
+            self.skipTest("No OpenAI API key defined")
         
     def test_7a_subtitles_openai_batch(self):
+        self._require_openai_key()
         self.log("**** test_7_subtitles_openai_batch ****")
         translation_content.DEBUG_CONTENT_CAP = 200
         self.delete(api.Endpoint.DONE.url(jobclass=api.JobClass.SUBTITLES), status=None)
@@ -334,6 +343,7 @@ class Test_1_Workflows (server.test.globals.TestTranslatePi):
         self.assertIsNotNone(self.content)
 
     def test_7b_epub_openai_batch(self):
+        self._require_openai_key()
         self.log("**** test_7b_epub_openai_batch ****")
         translation_content.DEBUG_CONTENT_CAP = 200
         self.delete(api.Endpoint.DONE.url(jobclass=api.JobClass.EBOOK), status=None)
@@ -407,7 +417,7 @@ class Test_2_Jobs (server.test.globals.TestTranslatePi):
     def setUp(self):
         self.noTelegramBot()
         super().setUp()
-        self.setUpApp(logging.DEBUG, file_logging="../../server/test/test_translating_jobs_")
+        self.setUpApp(logging.DEBUG, simulate_translation=True, file_logging="../../server/test/test_translating_jobs_")
         self.init_services()
 
     def test_1_default_test_jobs(self):
@@ -420,7 +430,7 @@ class Test_2_Jobs (server.test.globals.TestTranslatePi):
         self.post(api.Endpoint.SERVICES.url(), {api.FIELD_ID:self.SERVICE_NAME_2,
                                                 api.FIELD_STATUS:api.STATUS_RUNNING,
                                                 api.FIELD_TEST:True})
-        
+        time.sleep(1)
         jobs = []
         services = self.get(api.Endpoint.SERVICES.url())
         start = time.time()
@@ -587,7 +597,7 @@ class Test_3_Translators (server.test.globals.TestTranslatePi):
             jobs = self.get(api.Endpoint.RUNNING.url())
             self.assertGreater(jobs[0][api.FIELD_COMPLETION][Content.COMPLETION_TRANSLATED], 0)
 
-    def run_subtitles(self, clazz:str, job:dict|None=None, timeout:int|None=None):
+    def run_subtitles(self, clazz:str, job:dict|None=None, timeout:int|None=None, endpoint:str|None=None):
         if not job:
             job = SUBTITLES_JOB
         if not timeout:
@@ -602,6 +612,8 @@ class Test_3_Translators (server.test.globals.TestTranslatePi):
             translators.Translator.FIELD_RETRY_TIME: 5,
             api.FIELD_TEST: False
         }
+        if endpoint:
+            service[translators.OpenAITranslator.FIELD_ENDPOINT] = endpoint
         self.post(api.Endpoint.SERVICES.url(), service)
         self.post(api.Endpoint.ROOT.url(), job)
         services = self.get(api.Endpoint.SERVICES.url())
@@ -674,6 +686,9 @@ class Test_3_Translators (server.test.globals.TestTranslatePi):
 
     def test_09_subtitles_Gemini(self):
         self.run_subtitles("GeminiTranslator")
+
+    def test_09b_subtitles_Translategemma(self):
+        self.run_subtitles("TranslategemmaTranslator", endpoint="http://localhost:10000/")
 
     def test_10_offensive_language(self): # WARNING: Offensive/NSFW/graphic language used in this test. Refrain from reviewing input file used and test logs if you are minor.
         json = {api.FIELD_ID:"../../server/test/subtitles_offensive_language_short.srt",
