@@ -44,6 +44,11 @@ class Glyph:
     color: tuple[float, ...]
     color_space: str
     reason: str = ""
+    font_resource: str = ""
+    font_path: tuple[Invocation, ...] = ()
+    font_size: float = 0
+    scaling: float = 100
+    rise: float = 0
 
 
 @dataclass(frozen=True, slots=True)

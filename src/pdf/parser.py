@@ -114,6 +114,8 @@ class _Interpreter(PDFPageInterpreter):
         self.in_text = False
         self.text_clip = False
         self.valid_font = False
+        self.font_resource = ""
+        self.font_path = ()
 
     def init_state(self, ctm):
         super().init_state(ctm)
@@ -121,6 +123,8 @@ class _Interpreter(PDFPageInterpreter):
             self.graphicstate = self.parent.graphicstate.copy()
             self.textstate = self.parent.textstate.copy()
             self.valid_font = self.parent.valid_font
+            self.font_resource = self.parent.font_resource
+            self.font_path = self.parent.font_path
 
     def _diagnose(self, reason, detail, box=None):
         self.device.diagnostics.append(Diagnostic(reason, detail, box, self.operation, self.path))
@@ -203,16 +207,18 @@ class _Interpreter(PDFPageInterpreter):
 
     def do_Tf(self, fontid, fontsize):
         self.valid_font = isinstance(fontid, PSLiteral) and fontid.name in self.fontmap
+        self.font_resource = "/" + fontid.name if self.valid_font else ""
+        self.font_path = self.path
         super().do_Tf(fontid, fontsize)
 
     def do_q(self):
         super().do_q()
-        self.clip_stack.append((self.clips, self.valid_font))
+        self.clip_stack.append((self.clips, self.valid_font, self.font_resource, self.font_path))
 
     def do_Q(self):
         super().do_Q()
         if self.clip_stack:
-            self.clips, self.valid_font = self.clip_stack.pop()
+            self.clips, self.valid_font, self.font_resource, self.font_path = self.clip_stack.pop()
 
     def do_W(self):
         points = [segment[1:] for segment in self.curpath if segment[0] in {"m", "l"}]
@@ -341,6 +347,7 @@ class _Interpreter(PDFPageInterpreter):
                     apply_matrix_pt(transform, (0, state.rise))[1], char.bbox, fontname,
                     state.fontsize * hypot(matrix[2], matrix[3]), any(a for a, _ in styles),
                     any(b for _, b in styles), color, self.graphicstate.ncs.name, glyph_reason,
+                    self.font_resource, self.font_path, state.fontsize, state.scaling, state.rise,
                 ))
                 x += advance
         state.linematrix = (x, y)

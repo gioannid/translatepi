@@ -150,7 +150,8 @@ def unquote_prompt(clazz, prompt:str, clazzname:str="translator") -> str:
             getattr(clazz, prompt[translator_var_pos + len(translator_variable_prefix) : end]) +
             prompt[end + len(PROMPT_VARIABLE_SUFFIX) : ])
         prompt = p
-    return prompt
+    instructions = getattr(getattr(clazz, "content", None), "translation_instructions", "")
+    return f"{prompt}\n{instructions}" if instructions else prompt
 
 
 class RetryStrategy:
@@ -530,6 +531,8 @@ class Translator (ABC):
         batch = None
         last_rejection = None
         count_recurrent = True
+        outcome = "failure"
+        self._content.onStartTranslation(self.source_language, self.target_language, self._interrupt.is_set)
         try:
             if debug_abort := self.debug.get("DEBUG_SIMULATE_CONNECTION_ABORT_UPON_INTERRUPT"):
                 self.onDebug(f"DEBUG_SIMULATE_CONNECTION_ABORT_UPON_INTERRUPT is on, will simulate {debug_abort} when interrupted during conversation")
@@ -634,13 +637,25 @@ class Translator (ABC):
                     bot = None
                     batch = self._open_batch(count_recurrent)
                     count_recurrent = True
+            outcome = "success"
             return done
+        except (InterruptedError, asyncio.CancelledError):
+            outcome = "cancelled"
+            raise
         finally:
-            if batch:
-                batch.close()
-            self._content.onFinalizeTranslation()
-            self.onDebug(f"Exiting translation after {done} done items")
-            await self.closeConversation()
+            try:
+                if batch:
+                    batch.close()
+                self.onDebug(f"Exiting translation after {done} done items")
+                await self.closeConversation()
+            except (InterruptedError, asyncio.CancelledError):
+                outcome = "cancelled"
+                raise
+            except BaseException:
+                outcome = "failure"
+                raise
+            finally:
+                self._content.onTranslationResult(outcome)
 
     async def start(self, *,
                     cookies:list[dict]|None=None,

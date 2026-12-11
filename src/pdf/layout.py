@@ -12,6 +12,7 @@ from .model import Diagnostic, Fragment, PdfBlock, TextLine
 MATH_FONT = re.compile(r"^(?:CMMI|CMMIB|CMSY|CMEX|MSBM|MSAM|MTMI|Symbol|STIX.*Math|CambriaMath)", re.I)
 CODE_FONT = re.compile(r"Courier|Consolas|Mono|^CMTT", re.I)
 MATH_OPERATOR = re.compile(r"[=+−±×÷∈∉∑∫√∞≤≥∀∃≠∧∨⇒→⊆∩∪<>∗]")
+MATH_DELIMITED = re.compile(r"⌊[^⌊⌈⌋⌉]+⌋|⌈[^⌊⌈⌋⌉]+⌉")
 MATH_ATOM = re.compile(r"[A-Za-z0-9](?:\d+)?|[α-ωΑ-Ω]|[A-Z]{2,5}")
 TOKEN = re.compile(r"\S+")
 LEADER = re.compile(r"(?<=\S) *(?:\. *){4,}(?=(?:\d+)?\s*$)")
@@ -280,6 +281,9 @@ def _parts(line):
     if leader and not bullet:
         bullet = BOOKMARK.match(line.source)
     found = _math(line)
+    for expression in MATH_DELIMITED.finditer(line.source):
+        found = [part for part in found if part[1] <= expression.start() or part[0] >= expression.end()]
+        found.append((*expression.span(), "math", False))
     if bullet:
         found = [part for part in found if part[0] >= bullet.end()]
         found.append((*bullet.span(), "bullet", False))
@@ -288,7 +292,9 @@ def _parts(line):
         found = [part for part in found if part[1] <= leader.start()]
         found.append((*leader.span(), "leader", False))
     for i, character in enumerate(line.source):
-        if character in SYMBOL_MARKS:
+        if (character in SYMBOL_MARKS or character in "※†‡⌊⌋⌈⌉") and not any(
+            start <= i < end for start, end, _, _ in found
+        ):
             found.append((i, i + 1, "literal", False))
     for pattern, kind in ((IDENTIFIER, "literal"), (NUMBER, "number")):
         for match in pattern.finditer(line.source):

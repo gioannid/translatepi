@@ -1,6 +1,6 @@
 # TranslatePi PDF translation implementation plan
 
-**Status** — Milestones 1 and 2 are complete. The [extraction regression and coverage report](README.md#milestone-2-extraction) describe the fixture results. Milestone 3 covers translation, typesetting and persistence. PDF translation has not shipped.
+**Status** — Milestones 1–3 are complete. The [extraction report](README.md#milestone-2-extraction) and [Python API guide](README.md#milestone-3-python-api) cover the fixture results and derivative workflow. Milestone 4 connects PDF support to the CLI, server and client.
 
 ## Product decisions
 

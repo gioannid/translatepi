@@ -80,4 +80,40 @@ The regression checks parse all 63 pages twice and compare the complete records 
 
 Counts are characters eligible for translation after each parser's normalization and protection rules. The prototype run used its geometry-only extraction with no supplied column edges, Greek samples or formula anchors. The compliance count decreased because the production parser protects additional identifiers and numbers. With `--regions`, each production region lists the prototype regions that overlap its geometry, along with the reason and fragment geometry for excluded text.
 
-The targeted passages cleared manual comparison with the source renders. The paper retains two undecodable glyphs on pages 19 and 27 as separate protected regions. The surrounding prose is eligible. The report also accounts for bibliography entries, display math, inline fragments, literal identifiers, contents leaders, numbering and decorative text. Milestone 3 must verify that the recorded advances and regions preserve the original appearance when it writes a derivative.
+The targeted passages cleared manual comparison with the source renders. The paper retains two undecodable glyphs on pages 19 and 27 as separate protected regions. The surrounding prose is eligible. The report also accounts for bibliography entries, display math, inline fragments, literal identifiers, contents leaders, numbering and decorative text.
+
+## Milestone 3 Python API
+
+Install the project's Python requirements and the three optional PDF libraries listed above. The PDF typesetter embeds the bundled Liberation 2.1.5 serif, sans and monospace fonts. The upstream [release](https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5), [license](../../src/pdf/fonts/LICENSE.txt) and [author notice](../../src/pdf/fonts/AUTHORS.txt) accompany the fonts.
+
+With `src` on the Python import path, use the same translator interface as for other content types.
+
+```python
+import asyncio
+
+from pdf.content import PdfContent
+from translators import UppercaseTranslator
+
+content = PdfContent("paper.pdf")
+content.read("paper.pdf", scope=(1, 10))
+translator = UppercaseTranslator("English", "Greek", content)
+asyncio.run(translator.start())
+print(content.report.outcome, content.report.output, content.report.partial)
+```
+
+The scope uses inclusive entry indices. Omit it for a full job. The default destination is `paper.translated.pdf`. Pass `output_file` to `read()` to choose another destination. The source stays in place. The derivative is unencrypted, including when the source opens with an empty password.
+
+The SQLite checkpoint lives at `<output>.translatepi.sqlite`. It holds completed rows and failure status for the source hash, language pair, and layout version. A neighboring lock file coordinates writers across processes. Reopen the job with the same source and destination to continue. Pass `restart=True` to reset the active scope on the next write. Unfinished blocks outside or inside a published scope keep their source appearance. Cancellation and failed jobs keep the previous derivative and checkpoint completed entries. An unfinished multipart entry is requested again on resume.
+
+Use `content.rebuild()` to publish saved rows without a provider. Set cells in the indexed `Greek` column and call `content.onPersist(None)` to validate and publish a bulk edit. Keep the `[[TP-…]]` placeholders in each edit. `read_only=True` and `dry_run=True` leave the PDF and checkpoint untouched. Reports expose block dimensions, size ratios, shrink warnings, unsupported content, and any translation the renderer retained for review.
+
+To reproduce the exit checks, install the pinned experiment dependencies and the project's Python dependencies, then run the following from the repository root with Poppler on PATH.
+
+```sh
+python -m unittest discover -s src -p 'test_pdf*.py' -v
+python experiments/pdf/check_derivative.py --output /path/to/empty/review-directory
+```
+
+The audit generates identity, Uppercase, 125% expansion, 150% expansion, and deterministic Greek derivatives for all three fixtures. It checks page geometry, searchable Greek, source-text removal, shared table operands and preserved formulas. PDFium compares every page outside the recorded edit regions. Poppler renders the seven Greek review pages.
+
+The exit run produced 15 derivatives with unchanged source hashes. PDFium found zero changed pixels outside the edit regions across 315 page comparisons. Poppler also found zero on all seven Greek review pages. All 11 selected Greek replacements passed the extraction checks. Each of the four full-paper stress modes repainted 617 of 622 translated blocks. The five remaining blocks retained their source text because their protected fragments could not fit without overlap. The reports retain those translations and their block IDs for review.

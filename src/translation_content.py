@@ -148,7 +148,7 @@ class Batch:
         if max_length is None:
             max_length = self._owner.hint_maximum_translation_length()
         for (index, original) in batch.iterrows():
-            parts = Content.split_into_sentences(str(original[self._owner.columnOriginal]), max_length)
+            parts = self._owner.split_entry(index, str(original[self._owner.columnOriginal]), max_length)
             count = len(parts)
             for p, part in enumerate(parts):
                 if count > 1:
@@ -202,6 +202,7 @@ class Content:
     MINIMUM_TRANSLATION_LENGTH_RATIO = 0.42
     PART_INCREMENT = Decimal("0.01")
     PART_LAST = 1 - PART_INCREMENT
+    translation_instructions = ""
         
     ENTRY_NEW                   = 0
     MASK_ATTEMPTS               = 2 ** 10 - 1
@@ -224,7 +225,7 @@ class Content:
         self.columnOriginal = columnOriginal
         self.columnTranslated = columnTranslated
         self.maxIndex = content.index.max()
-        self.translate = pd.DataFrame(index=content.index, columns=["status"]).fillna(self.ENTRY_NEW)
+        self.translate = pd.DataFrame({"status": self.ENTRY_NEW}, index=content.index, dtype="int64")
         if skip is not None:
             self.translate.loc[skip, "status"] |= self.ENTRY_SKIPPED
         self.default_repeat = DEBUG_OVERRIDE_REPEAT if DEBUG_OVERRIDE_REPEAT else 1
@@ -233,7 +234,7 @@ class Content:
             LOGGER.debug(f"New translation content: {type(self).__name__} within #{content.index.min()} - #{self.maxIndex}")
             if skip is not None:
                 LOGGER.debug(f"Skipping {len(skip)} entries within #{skip.min()} - #{skip.max()}")
-        self._not_translatable = content.loc[content.apply(self.is_not_translatable, axis=1)].index
+        self._not_translatable = content.index if content.empty else content.loc[content.apply(self.is_not_translatable, axis=1)].index
         self.users = 0
         self.exclusive_user = None
         
@@ -491,6 +492,9 @@ class Content:
     
     def hint_maximum_translation_length(self) -> int:
         return 2000
+
+    def split_entry(self, index:Any, text:str, max_length:int) -> list[str]:
+        return self.split_into_sentences(text, max_length)
     
     def set_exclusive_user(self, exclusive_user):
         """
@@ -691,6 +695,12 @@ class Content:
 
     def onFinalizeTranslation(self):
         pass
+
+    def onStartTranslation(self, source_language, target_language, interrupted=None):
+        pass
+
+    def onTranslationResult(self, outcome):
+        self.onFinalizeTranslation()
 
 
 class IndexedEntries:
