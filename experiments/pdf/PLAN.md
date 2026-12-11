@@ -1,6 +1,6 @@
 # TranslatePi PDF translation implementation plan
 
-**Status** — Milestone 1 completed as a feasibility study. Start with Milestone 2. PDF support has not shipped. The prototype demonstrated text replacement on all three fixtures, but automatic table and formula handling remain open. No production code, provider integration or full Greek translation of the paper was part of the study.
+**Status** — Milestones 1 and 2 are complete. The [extraction regression and coverage report](README.md#milestone-2-extraction) describe the fixture results. Milestone 3 covers translation, typesetting and persistence. PDF translation has not shipped.
 
 ## Product decisions
 
